@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    cq:adobeTargetExportFormat="html"
+    cq:allowedTemplates="[/conf/rws-aem-dev/settings/wcm/templates/(?!page-).*]"
+    cq:conf="/conf/rws-aem-dev"
+    jcr:primaryType="sling:OrderedFolder"
+    jcr:title="RWS AEM Dev Fragments"
+    sling:configRef="/conf/rws-aem-dev">
+    <us/>
+</jcr:root>

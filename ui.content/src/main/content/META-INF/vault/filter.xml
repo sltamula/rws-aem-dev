@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/rws-aem-dev" mode="merge"/>
+    <filter root="/content/rws-aem-dev" mode="merge"/>
+    <filter root="/content/dam/rws-aem-dev" mode="merge">
+        <exclude pattern="/content/dam/rws-aem-dev(/.*)?"/>
+        <include pattern="/content/dam/rws-aem-dev/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/rws-aem-dev/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/rws-aem-dev" mode="merge"/>
+</workspaceFilter>
